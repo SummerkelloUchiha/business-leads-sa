@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Leads SA</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<div class="container">
+<h1>Business Leads SA</h1>
+<p>Commercial Property Intelligence for Security & Cleaning Companies</p>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<h2>Discover Commercial Opportunities in Umhlanga CBD</h2>
+
+<p>
+Business Leads SA is a commercial property intelligence platform designed for security,
+cleaning, and facilities management companies. The platform helps service providers
+identify potential customers by providing access to business names and estimated
+building footprint information.
+</p>
+
+<p>
+This demonstration version features a sample dataset of <strong>100 businesses located within the Umhlanga CBD</strong>.
+It has been created to showcase the concept and potential of a searchable commercial
+lead-generation platform.
+</p>
+
+<div style="background:#F8FAFC;padding:22px;border-left:5px solid #1E40AF;border-radius:10px;margin:30px 0;">
+<strong>Important Notice</strong><br><br>
+The area displayed for each business is <strong>not the actual internal floor area or gross building area</strong>.
+It is an <strong>estimated ground footprint</strong>, representing the approximate land area occupied by
+the building structure. The figures are intended for indicative and lead-generation purposes only
+and should not be relied upon as precise measurements.
+</div>
+
+<input id="search" type="text" placeholder="Search business name...">
+<input id="minArea" type="number" placeholder="Minimum area (m²)">
+<button id="filterBtn">Search Businesses</button>
+</div>
+</section>
+
+<section class="stats">
+<div class="container">
+<h2 id="count"></h2>
+<p style="color:#64748B;">
+Demo dataset containing businesses from Umhlanga CBD. Building areas shown are estimated ground footprints only.
+</p>
+</div>
+</section>
+
+<section class="grid container" id="businessGrid"></section>
+
+<script src="js/app.js"></script>
+</body>
+</html>
